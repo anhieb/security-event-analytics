@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SecurityEventAnalytics.Api/SecurityEventAnalytics.Api.csproj" />
+  </Folder>
+</Solution>

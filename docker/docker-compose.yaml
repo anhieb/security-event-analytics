@@ -1,0 +1,24 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+
+  # Für Ausbaustufe 2 (Persistenz) schon vorbereitet
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: sea
+      POSTGRES_USER: sea
+      POSTGRES_PASSWORD: sea_dev_only
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

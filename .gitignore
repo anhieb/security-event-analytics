@@ -1,0 +1,19 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.log
+
+## Secrets / lokale Konfiguration
+appsettings.Development.json
+.env
+
+## OS
+.DS_Store
+Thumbs.db
